@@ -133,9 +133,9 @@ Ces paramètres contournent les collisions mémoire du contrôleur BMC ASPEED (`
 ### 3.7 `PlatformInfo`
 Restauré à l'identique sur la base validée **`iMac19,1`** :
 - `SystemProductName` : `iMac19,1`
-- `SystemSerialNumber` : `C02D9VZWJV3Q`
-- `MLB` : `C020356094NLNV9CB`
-- `SystemUUID` : `A6890858-63BD-4E3B-8401-E9618626AFE8`
+- `SystemSerialNumber` : `C02xxxxxxxxQ`
+- `MLB` : `C02xxxxxxxxxxxxCB`
+- `SystemUUID` : `A68xxxxx63BD-xxxx-8401-Exxxxxxxxx8`
 - `UpdateSMBIOSMode` : `Create`
 
 ### 3.8 `UEFI`
