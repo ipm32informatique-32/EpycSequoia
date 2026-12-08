@@ -1,0 +1,2 @@
+# EpycSequoia
+HAckintoshEPYC AMD SEQUOIA 
